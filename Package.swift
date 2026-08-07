@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: packageName,
-            url: "https://github.com/vitoksmile/HealthKMP/releases/download/1.4.0/HealthKMP.xcframework.zip",
-            checksum:"461d5853d53d91dcd99fe31aa0356f2d3a27ba800934e841474ea9f7b79596d0"
+            url: "https://github.com/vitoksmile/HealthKMP/releases/download/1.5.0/HealthKMP.xcframework.zip",
+            checksum:"662bba97e5d3e01948b4b13d2fd1796f6ac0ff4a32607e3a12a76dfbe4ccdea9"
         ),
     ]
 )
